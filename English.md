@@ -1,4 +1,4 @@
-# English information
+# English-Information
 
 A carpet extension powering [MCTown](https://www.mctown.tech/) server.
 
@@ -8,7 +8,7 @@ The default configuration will not change any vanilla game behavior.
 
 <!-- TOC -->
 
-- [Carpet-MCT-Addition](#carpet-mct-addition)
+- [English-Information](#English-Information)
     - [Table of Contents](#table-of-contents)
     - [Rules](#rules)
         - [runCommandOnSign](#runcommandonsign)
